@@ -1,0 +1,32 @@
+{
+  "name": "rag_poc",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "ingest": "node --loader ts-node/esm src/ingest.ts",
+    "search": "node --loader ts-node/esm src/search.ts",
+    "test": "node --loader ts-node/esm src/index.ts",
+    "start": "node dist/search.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^25.0.2",
+    "@types/readline-sync": "^1.4.8",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@elastic/elasticsearch": "^9.2.0",
+    "@langchain/community": "^1.1.0",
+    "@langchain/core": "^1.1.5",
+    "@langchain/deepseek": "^1.0.3",
+    "@langchain/openai": "^1.2.0",
+    "@xenova/transformers": "^2.17.2",
+    "dotenv": "^17.2.3",
+    "langchain": "latest",
+    "readline-sync": "^1.4.10"
+  }
+}
